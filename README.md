@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/VPatil3155/D_S_A/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/VPatil3155/D_S_A/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/VPatil3155/D_S_A/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/VPatil3155/D_S_A/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/VPatil3155/D_S_A/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/VPatil3155/D_S_A/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/VPatil3155/D_S_A/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/VPatil3155/D_S_A/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/VPatil3155/D_S_A/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/VPatil3155/D_S_A/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/VPatil3155/D_S_A/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/VPatil3155/D_S_A/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/VPatil3155/D_S_A/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3894-traffic-signal-color](https://github.com/VPatil3155/D_S_A/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
