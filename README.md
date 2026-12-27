@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/VPatil3155/D_S_A/tree/master/1323-maximum-69-number) |
 | [1512-number-of-good-pairs](https://github.com/VPatil3155/D_S_A/tree/master/1512-number-of-good-pairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/VPatil3155/D_S_A/tree/master/1688-count-of-matches-in-tournament) |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/VPatil3155/D_S_A/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/VPatil3155/D_S_A/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2235-add-two-integers](https://github.com/VPatil3155/D_S_A/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/VPatil3155/D_S_A/tree/master/2413-smallest-even-multiple) |
